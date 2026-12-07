@@ -25,7 +25,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:text="Task 2 - Storage" />
+        android:text="Task 2" />
 
     <Button
         android:id="@+id/btnTask3"
@@ -37,19 +37,19 @@
         android:id="@+id/btnTask4"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Task 4 - SharedPreferences" />
+        android:text="Task 4" />
 
     <Button
         android:id="@+id/btnTask5"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Task 5 - DataStore" />
+        android:text="Task 5" />
 
     <Button
         android:id="@+id/btnTask6"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Task 6 - DataStore" />
+        android:text="Task 6" />
 
     <Button
         android:id="@+id/btnTask7"
